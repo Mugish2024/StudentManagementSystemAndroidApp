@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Management System</string>
+    <string name="student_management">Student Management</string>
+    <string name="course_management">Course Management</string>
+    <string name="enrollment_management">Enrollment Management</string>
+    <string name="add">Add</string>
+    <string name="view">View</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+</resources>

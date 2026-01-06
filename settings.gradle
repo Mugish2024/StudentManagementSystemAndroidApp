@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral() // This is now on a new line
+        gradlePluginPortal()
+    }
+}
+
+// Added a newline above to separate this block from pluginManagement
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "StudentManagementSystem"
+include(":app")
